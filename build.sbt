@@ -1,6 +1,6 @@
 name := "refined"
 version := "0.1-SNAPSHOT"
-scalaVersion := "3.10.0"
+scalaVersion := "3.10.1"
 organization := "objektwerks"
 libraryDependencies ++= {
   Seq(
